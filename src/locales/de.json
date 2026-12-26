@@ -1,0 +1,207 @@
+{
+  "gameTitle": "Reisende des Südtigris",
+  "home": {
+    "title": "Reisende des Südtigris Solo Helper",
+    "play1": "Spiele <a href='https://boardgamegeek.com/boardgame/350316/wayfarers-of-the-south-tigris' target='_blank' rel='noopener'><b>Reisende des Südtigris</b></a> solo gegen einen künstlichen Gegner.",
+    "play2": "Diese Applikation ersetzt die Planungskarten, verwaltet den Großteil des Spielertableaus des Gegners und führt dich durch das Spiel und das Solo-Regelwerk. Alle Schwerpunkte des Gegners werden unterstützt.",
+    "play3": "Du kannst auch mit der Erweiterung <a href='https://boardgamegeek.com/boardgameexpansion/427130/wayfarers-of-the-south-tigris-tides-of-trade' target='_blank' rel='noopener'>Gezeiten des Handels</a> spielen.",
+    "feedback": "Diskussion und Feedback:"
+  },
+  "setup": {
+    "title": "Konfiguration",
+    "botFocusSelection": {
+      "title": "Schwerpunkt des Gegners",
+      "feelDifferent": "Jeder Schwerpunkt des Gegners spielt sich anders."
+    },
+    "expansions": {
+      "title": "Erweiterungen",
+      "moonSagaPromoTilesWithoutTidesOfTradeExpansion": "Einige der Mondsaga Promo-Plättchen beziehen sich auf Elemente der Erweiterung Gezeiten des Handels. Wenn du ohne diese Erweiterung spielst, sortiere die entsprechenden Plättchen aus.",
+      "tides-of-trade": "Gezeiten des Handels",
+      "moonsaga-promo-tiles": "Mondsaga Promo-Plättchen"
+    }
+  },
+  "setupBot": {
+    "title": "Spielaufbau Gegner",
+    "instructions": {
+      "intro": "Baue das Spiel für 2 Personen auf, mit folgenden Änderungen für den Gegner:",
+      "aiBoard": "Auf der Rückseite der Spielertableaus befinden sich die Seiten für den Gegner. Suche das Tableau mit diesem Symbol (<b>Schwerpunkt {focus}</b>):",
+      "noDice": "Der Gegner verwendet keine Würfel.",
+      "playerMarker": "Lege den Spielermarker seiner Farbe auf das Startfeld der Tagebuchleiste.",
+      "workers": "Er beginnt mit 1 gelben Arbeiter und 1 blauen Arbeiter.",
+      "secondPlayer": "Der Gegner ist immer an zweiter Stelle am Zug. Er erhält weder Proviant noch Silber, beginnt das Spiel aber mit <b>1 Einfluss in der gelben Gilde und 1 Einfluss in der blauen Gilde</b>. Lege seinen restlichen Einfluss in seinen Vorrat.",
+      "noSchemeCards": "Der Gegner benötigt keine Planungskarten - der Kartenstapel, die Ressourcenleiste und die Kometenleiste des Gegners werden von dieser Applikation verwaltet. Wenn du Hilfe zu einer Aktion des Gegners brauchst, tippe auf die Aktion, um die Regeln anzuzeigen."
+    },
+    "ruleChanges": {
+      "title": "Regeländerungen",
+      "influenceLimits": "<b>Einflusslimit</b>: Anders als menschliche Spieler ist der Gegner nicht durch den Einfluss in seinem Vorrat begrenzt. Hat er keinen mehr, verwende Einfluss einer unbenutzten Farbe. Dieser gilt weiterhin als sein Einfluss.",
+      "costs": "Der Gegner <b>ignoriert alle Kosten</b> <i>(außer denen auf seinen Planungskarten)</i> und alle Voraussetzungen auf der Tagebuchleiste. Er erhält trotzdem alle Belohnungen der Tagebuchleiste.",
+      "icons": "Der Gegner <b>ignoriert alle Symbole auf allen Karten und Aufwertungsplättchen</b>, die er erhält. Das gilt auch für Kometen, Einfluss, kostenlose Aufwertungen usw. - einfach alles! Er erhält jedoch die Siegpunkte der erhaltenen Aufwertungsplättchen.",
+      "influenceCard": {
+        "title": "<b>Einfluss auf Karten</b>: Wenn der Gegner Einfluss auf einer Karte hat, mit der du interagieren möchtest, musst du ihn wie gewohnt bezahlen - gib den Betrag in der Applikation auf dem aktuellen Bildschirm ein. Wenn der Gegner mit einer Karte interagieren möchte, auf der du Einfluss hast, hast du die Wahl:",
+        "letThem": "Lass ihn interagieren. Du darfst dir dann entweder 1 Proviant oder 1 Silber aus dem allgemeinen Vorrat nehmen.",
+        "denyThem": "Verweigere es ihm. Du darfst 1 Proviant oder 1 Silber bezahlen, damit er gemäß seiner üblichen Prioritäten zur nächsten Karte weitergeht. Du kannst das mehrmals tun, solange du es dir leisten kannst. Du kannst ihm eine Kartenart nicht vollständig verweigern."
+      }
+    }
+  },
+  "turnPlayer": {
+    "title": "Spieler",
+    "execute": "Führe deinen Zug aus.",
+    "botSilver": "Silber/Proviant, die du an den Gegner zahlst:"
+  },
+  "turnBot": {
+    "title": "Gegner: {focus}",
+    "executed": "Ausgeführt",
+    "notPossible": "Nicht möglich"
+  },
+  "gameEnd": {
+    "title": "Spielende",
+    "scoring": {
+      "title": "Siegpunkte",
+      "primaryLandWaterTags": "Primäre Land-/Wassersymbole",
+      "secondaryLandWaterTags": "Sekundäre Land-/Wassersymbole",
+      "spaceInspirationCards": "Himmels-/Inspirationskarten",
+      "upgradeTiles": "Karawane: Aufwertungsplättchen",
+      "caravanSquare": "Karawane: 1 SP pro 2×2-Quadrat",
+      "guildMajorities": "Gildenmehrheiten",
+      "fullHourglass": "2 SP für eine volle Sanduhr",
+      "totalVP": "Gesamt SP"
+    }
+  },
+  "sideBar": {
+    "turn": "Zug {turn}"
+  },
+  "cardVP": {
+    "title": "SP der Karten des Gegners",
+    "vp": "SP",
+    "endGameScoringHint": "Auf erhaltenen Aufwertungsplättchen aufgedruckte SP und Gildenmehrheiten werden bei der Schlusswertung addiert."
+  },
+  "botFocus": {
+    "townsfolk": "Stadtbewohner",
+    "upgrade": "Aufwertung",
+    "space": "Himmel",
+    "journal": "Tagebuch"
+  },
+  "rules": {
+    "action": {
+      "general": {
+        "spendInfluencePossible": "Kann er den angegebenen Einfluss nicht ausgeben, ist die Aktion nicht möglich.",
+        "gainInfluence": "Der Gegner legt den angegebenen Einfluss in die Gilde(n).",
+        "silverBonus": "Der Gegner bewegt den Marker auf der Ressourcenleiste um die angegebene Anzahl Schritte <i>(wird von der Applikation verwaltet)</i>."
+      },
+      "cardInspiration": {
+        "title": "Inspirationskarte",
+        "gainCard": "Der Gegner erhält 1 Inspirationskarte."
+      },
+      "cardLand": {
+        "title": "Landkarte",
+        "gainCard": "Der Gegner erhält 1 Landkarte.",
+        "drawPile": "Der Gegner zieht 1 Landkarte vom Nachziehstapel."
+      },
+      "cardSpace": {
+        "title": "Himmelskarte",
+        "gainCard": "Der Gegner erhält 1 Himmelskarte."
+      },
+      "cardWater": {
+        "title": "Wasserkarte",
+        "gainCard": "Der Gegner erhält 1 Wasserkarte.",
+        "drawPile": "Der Gegner zieht 1 Wasserkarte vom Nachziehstapel."
+      },
+      "cardTownsfolk": {
+        "title": "Stadtbewohnerkarte",
+        "gainCard": "Der Gegner erhält 1 Stadtbewohnerkarte."
+      },
+      "comet": {
+        "title": "Komet",
+        "instruction": "Der Gegner erhält 1 Kometen <i>(wird von der Applikation verwaltet)</i>."
+      },
+      "influence": {
+        "title": "Einfluss erhalten"
+      },
+      "silver": {
+        "title": "Silber erhalten"
+      },
+      "influenceCard": {
+        "title": "Karte beeinflussen",
+        "instruction": "Der Gegner legt 1 Einfluss auf eine Karte. Wähle nach Farb- und Kartenpriorität."
+      },
+      "journal": {
+        "title": "Tagebuch schreiben",
+        "moveJournalTrack": "Der Gegner rückt auf der Tagebuchleiste vor. Hat er mehrere Möglichkeiten, folgt er der Richtung des Pfeils.",
+        "lastColumn": "Beim Vorrücken in die letzte Spalte der Tagebuchleiste wählt der Gegner nie die mittlere Möglichkeit. Hast du das Feld blockiert, auf das er vorgerückt wäre, rückt er stattdessen auf das andere verfügbare Feld in dieser letzten Spalte vor.",
+        "additionalStepPriority": "Prüfe vor dem Vorrücken, wo sich der Spielermarker des Gegners im Vergleich zu deinem befindet. Liegt er zurück, gibt er 1 schwarzen Einfluss aus, um wenn möglich ein zusätzliches Feld vorzurücken. Befindet er sich in derselben Spalte, kostet das 2 schwarzen Einfluss, und liegt er vorne, 3 schwarzen Einfluss. Beachte, dass er den benötigten schwarzen Einfluss auch während seiner ersten Bewegung erhalten kann. Die Einflusskosten richten sich jedoch nach seiner Position vor dieser ersten Bewegung. Er rückt nur dann ein 2. Mal vor, wenn er den benötigten schwarzen Einfluss ausgeben kann.",
+        "benefits": "Wähle für jedes Feld, auf das der Gegner vorgerückt ist, <b>den Effekt aus</b>, um die Folgeaktionen anzuzeigen."
+      },
+      "upgradeTile": {
+        "title": "Aufwertungsplättchen",
+        "gainTile": "Der Gegner erhält 1 Aufwertungsplättchen (grün, schwarz, gelb oder blau - gemäß der Farbpriorität).",
+        "placeBoard": "Der Gegner legt es auf sein Tableau, beginnend in der unteren linken Ecke seiner Karawane. Von dort aus legt er weitere Aufwertungsplättchen an: zuerst die unterste Reihe von links nach rechts, dann die mittlere Reihe von rechts nach links und zuletzt die oberste Reihe von links nach rechts. Drehe rechteckige Plättchen nach Bedarf, damit sie diesem gewundenen Pfad folgen.",
+        "benefits": "Wenn du ein Aufwertungsplättchen legst, <b>wähle die Effekte aus</b> (die in der Karawane abgedeckt werden), um die Folgeaktionen anzuzeigen.",
+        "moreTiles": "Erhält der Gegner mehr Aufwertungsplättchen, als er Platz hat, lege alle weiteren Plättchen einfach neben sein Tableau (ohne dass er dafür Vorteile erhält)."
+      },
+      "upgradeTileWorker": {
+        "title": "Arbeiter-Aufwertungsplättchen",
+        "gainTile": "Der Gegner erhält 1 Arbeiter-Aufwertungsplättchen."
+      },
+      "upgradeTileSpecial": {
+        "title": "Pinkes Aufwertungsplättchen",
+        "gainTile": "Der Gegner erhält 1 pinkes Aufwertungsplättchen."
+      },
+      "worker": {
+        "title": "Arbeiter einsetzen",
+        "placeWorker": "Der Gegner setzt 1 Arbeiter der angegebenen Farbe ein (falls in seinem Vorrat vorhanden).",
+        "workerColors": "Der Gegner setzt grüne Arbeiter nur auf Stadtbewohnerkarten, gelbe Arbeiter nur auf Landkarten und blaue Arbeiter nur auf Wasserkarten ein.",
+        "printedActions": "Klicke unten auf das <b>gewählte Arbeiterfeld</b>, um die Folgeaktionen anzuzeigen, die der Gegner ausführt."
+      },
+      "getWorker": {
+        "title": "Arbeiter zurücknehmen",
+        "instruction": "Der Gegner nimmt gemäß der Farbpriorität einen Arbeiter von einer offen liegenden Karte."
+      }
+    },
+    "priority": {
+      "title": "Prioritäten des Gegners",
+      "intro": "Die meisten Aktionen des Gegners zeigen eine Priorität für die Auswahl von Karten, Aufwertungsplättchen und Arbeitern.",
+      "positionPriority": {
+        "title": "Positionspriorität",
+        "description": "Folge bei der Auswahl von Karten oder Aufwertungsplättchen diesen Prioritätssymbolen, um das gewünschte Element zu bestimmen. Ist es nicht verfügbar oder verweigerst du es, wähle das nächstmögliche in Pfeilrichtung und beginne am Ende gegebenenfalls wieder von vorne."
+      },
+      "colourPriority": {
+        "title": "Farbpriorität",
+        "description": "Folge der Farbpriorität, wenn der Gegner einen Arbeiter erhält, eine Karte beeinflusst oder ein Aufwertungsplättchen erhält. Ist die Farbe nicht verfügbar, wähle die nächste Farbe in der Reihe."
+      },
+      "inspirationCardPriority": {
+        "title": "Priorität für Inspirationskarten",
+        "description": "Wenn der Gegner eine Inspirationskarte erhält, folge diesen Symbolen. Sie zeigen die bevorzugte Reihenfolge der 3 untersten Inspirationskarten."
+      },
+      "specialUpgradeTilePriority": {
+        "title": "Priorität für pinke Aufwertungsplättchen",
+        "description": "Wenn der Gegner ein pinkes Aufwertungsplättchen erhält, bevorzugt er das hervorgehobene. Ist es nicht verfügbar, wähle das nächste verfügbare im Uhrzeigersinn."
+      }
+    }
+  },
+  "notfound": {
+    "title": "Nicht Gefunden"
+  },
+  "action": {
+    "playGame": "Spielen",
+    "startGame": "Spiel starten",
+    "next": "Weiter",
+    "nextRound": "Nächste Runde",
+    "abortGame": "Spiel abbrechen",
+    "abortGameConfirm": "Das aktuelle Spiel wird abgebrochen - bist du sicher?",
+    "endGame": "Spiel beenden",
+    "endGameConfirm": "Dieses Spiel wird beendet - bist du sicher?",
+    "endGameGoToScoringConfirm": "Dieses Spiel beenden und zur Wertung gehen?",
+    "cancel": "Abbrechen",
+    "backToHome": "Zurück zum Anfang",
+    "back": "Zurück",
+    "close": "Schließen",
+    "ok": "OK"
+  },
+  "footer": {
+    "credits": "Credits"
+  },
+  "serviceWorkerUpdatedRefresh": {
+    "title": "Applikation neu laden",
+    "notice": "Die Applikation wurde aktualisiert - möchtest du die Seite neu laden um die neueste Version zu nutzen?"
+  }
+}
