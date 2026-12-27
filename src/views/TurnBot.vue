@@ -1,7 +1,7 @@
 <template>
   <SideBar :navigationState="navigationState"/>
   <h1>
-    {{t(`turnBot.title`,{focus:t(`botFocus.${state.setup.botFocus}`)})}}
+    {{t(`turnBot.title`)}}
     <AppIcon v-if="botActions?.isRest" name="rest" class="restIcon"/>
   </h1>
 
