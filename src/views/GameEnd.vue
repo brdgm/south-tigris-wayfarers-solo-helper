@@ -3,6 +3,10 @@
 
   <FinalScoring/>
 
+  <p class="mt-3">
+    {{t('setup.botFocusSelection.title')}}: <b>{{t(`botFocus.${state.setup.botFocus}`)}}</b>
+  </p>
+
   <FooterButtons endGameButtonType="endGame"/>
 </template>
 

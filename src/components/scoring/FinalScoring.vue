@@ -10,7 +10,7 @@
             <span class="fw-bold">{{t('turnPlayer.title')}}</span>
           </th>
           <th scope="col">
-            <span class="fw-bold">{{t(`turnBot.title`,{focus:t(`botFocus.${state.setup.botFocus}`)})}}</span>
+            <span class="fw-bold">{{t(`turnBot.title`)}}</span>
           </th>
         </tr>
         <tr>
