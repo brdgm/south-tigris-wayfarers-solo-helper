@@ -49,7 +49,7 @@
     "botSilver": "Silver/Provisions you pay to the AI:"
   },
   "turnBot": {
-    "title": "{focus} AI",
+    "title": "AI",
     "executed": "Executed",
     "notPossible": "Not Possible"
   },

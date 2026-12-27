@@ -49,7 +49,7 @@
     "botSilver": "AI에게 지불한 은화/보급품:"
   },
   "turnBot": {
-    "title": "{focus} AI",
+    "title": "AI",
     "executed": "실행됨",
     "notPossible": "실행 불가"
   },
